@@ -75,12 +75,14 @@ body{
 } */
 
 #wrapper {
+
   border-radius: 20px;
   box-sizing: border-box;
   text-align: center;
   /* width: 450px; */
     width: 90%;
   max-width: 450px;
+  min-width: 500px;
   padding: 0 0 70px 0;
   height: fit-content;
   color: #fff;
@@ -89,6 +91,7 @@ body{
    box-shadow: 0 4px 7px rgba(0, 0, 0, 0.512);
 
 }
+
 
 h1 {
   font-size: 35px;
@@ -119,17 +122,4 @@ p {
   font-size: 30px;
   color: #ffffffb5;
   font-weight: 900;
-}
-
-@media screen and (max-width: 360px) {
-#wrapper {
-  #wrapper {
-    width: 90%;
-  }
-}
-body{
-  width: 100%;
-  background-color:  #7780e4;
-}
-
 }
